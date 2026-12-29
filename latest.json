@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.6.1",
-  "url": "https://github.com/VirgilFox/axe-tuner-releases/releases/download/v1.6.1/axe-tuner.apk",
-  "notes": "Axe Tuner now tells you when a new version is ready, and can install it for you."
+  "versionCode": 27,
+  "versionName": "1.6.2",
+  "url": "https://github.com/VirgilFox/axe-tuner-releases/releases/download/v1.6.2/axe-tuner.apk",
+  "notes": "Updating Axe Tuner now takes fewer steps."
 }
